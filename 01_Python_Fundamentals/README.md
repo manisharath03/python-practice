@@ -7,6 +7,6 @@ Topics covered:
 - Data Types
 - Operators
 - Input and Output
--Type Conversion
--Conditional Statements
--Nested If and Logical Conditions
+- Type Conversion
+- Conditional Statements
+- Nested If and Logical Conditions
