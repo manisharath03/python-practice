@@ -6,5 +6,5 @@ Topics covered:
 - Variables
 - Data Types
 - Operators
-- Conditional Statements
-- Nested If and Logical Conditions
+- Conditional Statements and Nested If
+- Strings
